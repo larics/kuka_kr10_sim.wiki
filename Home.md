@@ -1,6 +1,6 @@
 Welcome to the kuka_kr10_sim wiki!
 
-This repo contains packages to run robot KUKA KR10 R1100 sixx in Gazebo simulator.
+This repo contains packages to run robot KUKA KR10 R1100 sixx in Gazebo simulator. These packages are developed and tested on ROS Noetic distribution.
 
 # Gazebo simulator
 To launch KUKA KR10 Gazebo simulator run:
