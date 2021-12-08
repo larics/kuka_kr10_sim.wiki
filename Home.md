@@ -5,13 +5,13 @@ This repo contains packages to run robot KUKA KR10 R1100 sixx in Gazebo simulato
 # Prerequirements
 Check ros-control and ros-controllers packages are installed.
 
-`sudo apt-get install ros-noetic-ros-control`
+`sudo apt-get install ros-${rosdistro}-ros-control`
 
-`sudo apt-get install ros-noetic-ros-controllers`
+`sudo apt-get install ros-${rosdistro}-ros-controllers`
 
 Install RQT Joint Trajectory Controller
 
-`sudo apt-get install ros-noetic-rqt-joint-trajectory-controller`
+`sudo apt-get install ros-${rosdistro}-rqt-joint-trajectory-controller`
 
 Install scipy
 
@@ -30,12 +30,7 @@ To control the robot ROS-Control is used. Robot is controlled using JointTraject
 ## Moving robot
 ### Using RQT Joint Trajectory Controller
 
-To move robot you can use ROS RQT Joint Trajectory controller.
-To install Rqt Joint Trajectory controller run:
-
-`sudo apt-get install ros-noetic-rqt-joint-trajectory-controller`
-
-To run Rqt Joint trajectory controller run:
+To move robot you can use ROS RQT Joint Trajectory controller:
 
 `rosrun rqt_joint_trajectory_controller rqt_joint_trajectory_controller`
 
