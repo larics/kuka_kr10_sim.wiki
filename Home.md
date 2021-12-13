@@ -38,3 +38,7 @@ In Rqt GUI you need to choose arm_controller from controller_manager. Once you s
 
 ### Through ROS-node.
 In order to send robot to goal position through python ROS-Node, please check prepared script under kuka_kr10_gazebo/scripts/robotTest.py
+
+## Visualize link_6 path
+In order to visualize path of link_6 in Rviz, run:
+`rosrun kuka_kr10_gazebo visualizer.py`
