@@ -41,4 +41,5 @@ In order to send robot to goal position through python ROS-Node, please check pr
 
 ## Visualize link_6 path
 In order to visualize path of link_6 in Rviz, run:
+
 `rosrun kuka_kr10_gazebo visualizer.py`
